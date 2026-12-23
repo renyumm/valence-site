@@ -518,7 +518,7 @@ const heroViews = {
     en: { title: "Valence Desktop · Agile Collaboration & Live Formulas", alt: "Valence Desktop live task plan and financial variance analysis" }
   },
   gallery: {
-    src: "assets/screens/workbench-gallery.webp",
+    src: "assets/screens/workbench-gallery.webp?v=20261223-2",
     zh: { title: "Valence Lab · 7+ 工作台试剂架与自研沙盒", alt: "Valence 纯白画廊实验台单页界面实拍" },
     en: { title: "Valence Lab · 7+ Workbench Gallery & Dev Sandbox", alt: "Valence clean workbench gallery screenshot" }
   },
@@ -562,7 +562,7 @@ const paretoPresets = {
 
 const workbenches = {
   gallery: {
-    src: "assets/screens/workbench-gallery.webp",
+    src: "assets/screens/workbench-gallery.webp?v=20261223-2",
     zh: {
       domain: "平台与企业自研",
       tag: "7 款官方套件 + 个人自研 MCP 沙盒",
