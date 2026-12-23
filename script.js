@@ -518,9 +518,9 @@ const heroViews = {
     en: { title: "Valence Desktop · Agile Collaboration & Live Formulas", alt: "Valence Desktop live task plan and financial variance analysis" }
   },
   gallery: {
-    src: "assets/screens/workbench-gallery.webp?v=20261223-2",
-    zh: { title: "Valence Lab · 7+ 工作台试剂架与自研沙盒", alt: "Valence 纯白画廊实验台单页界面实拍" },
-    en: { title: "Valence Lab · 7+ Workbench Gallery & Dev Sandbox", alt: "Valence clean workbench gallery screenshot" }
+    src: "assets/screens/workbench-gallery.webp?v=20261224-1",
+    zh: { title: "Valence Lab · 已装试剂架（8）与官方功能市场（7）", alt: "Valence 实验台已装试剂架与官方功能市场完整界面实拍" },
+    en: { title: "Valence Lab · Installed Rack (8) & Official Market (7)", alt: "Valence full workbench gallery and marketplace screenshot" }
   },
   redaction: {
     src: "assets/screens/offline-redaction.webp",
@@ -562,12 +562,12 @@ const paretoPresets = {
 
 const workbenches = {
   gallery: {
-    src: "assets/screens/workbench-gallery.webp?v=20261223-2",
+    src: "assets/screens/workbench-gallery.webp?v=20261224-1",
     zh: {
       domain: "平台与企业自研",
       tag: "7 款官方套件 + 个人自研 MCP 沙盒",
-      title: "纯白画廊实验台与企业 IT 自研闭环",
-      screenTitle: "Valence Lab · 纯白画廊实验台（单页实拍）",
+      title: "纯白画廊实验台与官方功能市场闭环",
+      screenTitle: "Valence Lab · 已装试剂架（8）与官方功能市场（7）",
       callout: "一眼看点：7 款官方签名工作台与 IT 自研插件同架管理，点卡片即启封、断网零白屏",
       desc: "像装 App 一样按部门按需装配 7 款官方签名工作台，支持纯内网与断网零白屏运行。对大中型企业 IT 开放双轨独立 Ed25519 验签与个人 MCP 沙盒，可直连 Cursor / Claude Code / Codex 快速开发专属内部插件，验通后一键上架公司试剂架。",
       points: [
