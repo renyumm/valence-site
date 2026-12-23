@@ -1,15 +1,12 @@
 # VALENCE Site
 
-VALENCE 三产品体系官方展示站。
+VALENCE 企业级 AI 智能协作与专业工作台（及 ION · VALENCE · REACTOR 三产品体系）官方展示站。
 
-## 产品关系
+## 2026-12-23 更新概览
 
-- **ION · Data Intelligence**：负责连接、治理与理解企业数据，让数据成为可被 AI 调用的“离子”。
-- **VALENCE · Enterprise Intelligence**：三产品体系的智能中枢，连接人、Agent、专家、Skill、任务与自动化。
-- **Catalyst · Chief Orchestrator**：VALENCE 内部的 AI 协调者，不是第四款产品；负责理解、协调、委派与汇总。
-- **REACTOR · Control & Feedback**：把智能决策转化为经过约束与安全校验的控制策略，并回传执行反馈。
-
-三款产品共享同一 Runtime，可单独部署，也可自由组合为 `ION → VALENCE → REACTOR` 的完整反应链。ION、REACTOR 和第三方能力可作为插件接入 VALENCE；VALENCE 也可整体作为 API 接入其他系统。
+- **对齐 `Valence v1.6.12` / `Windows v0.4.59` 最新宣讲双稿**：保留深色科技感视觉基调与 `ION · VALENCE · REACTOR` 三产品格局，突出已全线投产的 7 大签名专业工作台、企业自研 MCP 沙盒、Windows 本机离线脱敏保护、四道安全合规底线与 **2 周真实试点**路径。
+- **零外链阻塞**：移除 Google Fonts 外部请求，采用系统无延迟字体栈；全部实机截图与 14 页最新 CIO 推介手册均已转为高清 WebP，内嵌最新 PDF（`assets/brochure/VALENCE-brochure.pdf`）。
+- **国内留资与兜底**：联系弹窗支持 `hello@valence.chat` 一键复制、FormSubmit AJAX 投递至 `strrenyumm@gmail.com`，并内置网络失败时的一键 `mailto:` 客户端兜底。
 
 ## 本地预览
 
@@ -19,11 +16,11 @@ python3 -m http.server 8080
 
 访问 `http://127.0.0.1:8080`。追加 `?lang=en` 可直接预览英文页面。
 
-## 宣传册与联系表单
+## 资产目录
 
-- `assets/brochure/` 保存宣传册 PDF 及 7 张逐页网页图。
-- 联系表单通过 FormSubmit AJAX 投递至 `strrenyumm@gmail.com`。
-- 首次上线需在收件邮箱中点击 FormSubmit 的 **Activate Form** 链接，之后访客消息才会正常转发。
+- `assets/screens/`：12 张零客户泄漏的 Valence 真机实拍 WebP 截图（主协作空间、实验台画廊与自研沙盒、N01–N09 七大专业工作台、Windows 本机离线脱敏、零代码白标与离线商业授权）。
+- `assets/brochure/`：最新 14 页 CIO 推介手册逐页 WebP（`page-01.webp`–`page-14.webp`）及完整 PDF（`VALENCE-brochure.pdf`）。
+- `assets/og-cover.jpg`：社交媒体与微信分享卡片封面图（`1200×630`）。
 
 ## 容器部署
 
