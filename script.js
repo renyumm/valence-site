@@ -1197,4 +1197,11 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactDialog();
   initCopyButtons();
   initNavigation();
+
+  window.addEventListener("load", () => {
+    [heroViews.gallery.src, heroViews.redaction.src, govViews.license.src].forEach((src) => {
+      const pre = new Image();
+      pre.src = src;
+    });
+  });
 });

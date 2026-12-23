@@ -161,6 +161,20 @@ main, .footer { position: relative; z-index: 1; }
 .zoom-btn:hover { color: #fff; border-color: var(--line-bright); background: rgba(50, 217, 245, .12); }
 .device-viewport { padding: 7px; background: #060f1c; cursor: zoom-in; }
 .device-viewport img { width: 100%; height: auto; border-radius: 9px; display: block; box-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+.device-viewport-fixed {
+  position: relative;
+  aspect-ratio: 154 / 100;
+  overflow: hidden;
+  padding: 0;
+}
+.device-viewport-fixed img {
+  position: absolute;
+  inset: 7px;
+  width: calc(100% - 14px);
+  height: calc(100% - 14px);
+  object-fit: contain;
+  background: #ffffff;
+}
 .stage-switcher { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .stage-pill {
   border: 1px solid var(--line); background: rgba(10, 22, 39, .68); color: var(--muted);
